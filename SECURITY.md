@@ -9,7 +9,7 @@ We take the security of moonvers and of the apps our customers run on it serious
 Report it privately in one of these ways:
 
 1. **GitHub private vulnerability reporting (preferred for anything in these repositories).** Open the affected repository, go to the **Security** tab and choose **Report a vulnerability**. Only the moonvers maintainers can see the report.
-2. **Email [admin@moonvers.com](mailto:admin@moonvers.com).** Use this for the moonvers platform itself (moonvers.com, app.moonvers.com, hosted apps, the connector at `https://mcp.moonvers.com`). You can also use [moonvers.com/security](https://moonvers.com/security). That page also has a report form.
+2. **Email [security@moonvers.com](mailto:security@moonvers.com).** Use this for the moonvers platform itself (moonvers.com, app.moonvers.com, hosted apps, the connector at `https://mcp.moonvers.com`). You can also use [moonvers.com/security](https://moonvers.com/security). That page also has a report form.
 
 Please include:
 

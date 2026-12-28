@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Help with your account or a project
     url: https://moonvers.com/contact
-    about: Account, billing and project questions go to the moonvers contact page or admin@moonvers.com.
+    about: Account or project help goes to support@moonvers.com. For invoices and payments use billing@moonvers.com.
   - name: Report a security vulnerability
     url: https://github.com/moonvers/.github/blob/main/SECURITY.md
     about: Please don't open a public issue. Our security policy explains how to report privately.

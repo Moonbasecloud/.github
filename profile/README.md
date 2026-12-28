@@ -19,30 +19,26 @@
 
 <br/>
 
-Build your app in Claude, ChatGPT or Cursor. Moonvers takes it from your first prompt to a live HTTPS address. From the same conversation, you can connect PostgreSQL, check visitor traffic and roll back a release.
+Built an app in an AI chat? Publish it on Moonvers, then ask for changes in the same conversation. Your visitors keep the same link.
 
 ## Quick start
 
-1. **Add the connector** to your AI tool. You sign in to moonvers in the browser and approve access; no API key goes into the chat.
+1. **[Choose your AI tool](https://moonvers.com/connect/)** and add the Moonvers connector (`https://mcp.moonvers.com`). Sign in in your browser. Never paste a password or API key into chat.
 
-   ```text
-   https://mcp.moonvers.com
-   ```
+   [Free plan](https://moonvers.com/pricing) · 1 project, 50 MB total storage including the database and versions, 10,000 visits a month. The app sleeps when idle and wakes on a visit. Use the included address. Custom domains and team access require a paid plan.
 
-   Setup steps for Claude, ChatGPT, Cursor, VS Code, Gemini CLI and Devin Desktop: [Deploy from any AI chat](https://moonvers.com/connect/?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch).
-2. **Ask for your app** in the chat, for example: *"Build me an event page for the Riverbend Summer Picnic where guests can RSVP, with a database for guests. Launch it on moonvers and send me the link."*
+2. **Publish a sample.** In the connected chat, ask “Build a picnic RSVP page for Saturday at 3 pm with a guest list. Publish it on Moonvers and send me the link.” Open the link and add a fictional guest.
+3. **Update the same app.** Ask “Move the picnic to 4 pm. Update the same project and keep the guest list.” Refresh the original link and check the time and your sample RSVP.
 
-   Already have the project? If it is open in an AI coding tool that can read its files (Claude Code, Cursor, Codex and others), ask it to deploy. If you only have the files, upload a ZIP with the **+ New mission** button in the moonvers app.
-3. **Keep running it from the chat**: *"Connect my domain."* · *"Roll back to yesterday's version."* · *"How many visitors did I get this week?"*
-
-   Every project gets a free address. Connecting your own domain is on paid plans.
-
-New here? Start with the [getting started guide](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch) or open the ready-made version of the app above, event-rsvp ([code](https://github.com/moonvers/moonvers-examples/tree/main/event-rsvp)), from the first prompt to a follow-up change.
+[Explore the RSVP example](https://github.com/moonvers/moonvers-examples/tree/main/event-rsvp) · [Ask the community](https://github.com/moonvers/moonvers-skill/discussions/1)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/dashboard.png" width="100%" alt="Moonvers dashboard with visitor traffic, storage usage and recent activity">
   <br/><sub>Track traffic, storage and recent activity across your apps. Demo data.</sub>
 </p>
+
+<details>
+<summary>View project health and database backups (2 screenshots)</summary>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/project-overview.png" width="100%" alt="Moonvers project overview with health, visitors, live preview and versions">
@@ -53,6 +49,8 @@ New here? Start with the [getting started guide](https://moonvers.com/help/getti
   <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/database.png" width="100%" alt="Moonvers database storage and a list of available backups">
   <br/><sub>See how much storage your database uses and which backups are available. Demo data.</sub>
 </p>
+
+</details>
 
 ## What moonvers runs for your app
 
@@ -96,12 +94,13 @@ Running on moonvers? Show it in your README:
 
 ## Security and trust
 
-- **Report a vulnerability privately:** use **Report a vulnerability** in the Security tab of any of our public repositories, or email [admin@moonvers.com](mailto:admin@moonvers.com). Please don't open a public issue. Details: [SECURITY.md](https://github.com/moonvers/.github/blob/main/SECURITY.md).
+- **Report a vulnerability privately:** use **Report a vulnerability** in the Security tab of any of our public repositories, or email [security@moonvers.com](mailto:security@moonvers.com). Please don't open a public issue. Details: [SECURITY.md](https://github.com/moonvers/.github/blob/main/SECURITY.md).
 - **Is moonvers up?** [moonvers.com/status](https://moonvers.com/status?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch)
 
 ## Support and community
 
-- **Help with your account or a project:** the [contact page](https://moonvers.com/contact?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch), or email [admin@moonvers.com](mailto:admin@moonvers.com).
+- **Billing and invoices:** [billing@moonvers.com](mailto:billing@moonvers.com)
+- **Help with your account or a project:** the [contact page](https://moonvers.com/contact?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch), or email [support@moonvers.com](mailto:support@moonvers.com).
 - **A wrong fact in the Skill or a broken example:** open an issue in [moonvers-skill](https://github.com/moonvers/moonvers-skill/issues) or [moonvers-examples](https://github.com/moonvers/moonvers-examples/issues).
 - **Questions and ideas:** [Discussions in moonvers-skill](https://github.com/moonvers/moonvers-skill/discussions).
 
