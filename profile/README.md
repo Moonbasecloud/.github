@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://moonvers.com/?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/moonvers-dark.svg">
-      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/moonvers-light.svg" width="100%" alt="moonvers — Build it with AI. Run it with a sentence.">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/Github.png">
+      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/brand-panel.svg" width="100%" alt="moonvers.com — One command. Live in minutes.">
     </picture>
   </a>
 </p>
