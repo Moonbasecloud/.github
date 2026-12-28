@@ -44,6 +44,16 @@ New here? Start with the [getting started guide](https://moonvers.com/help/getti
   <br/><sub>Track traffic, storage and recent activity across your apps. Demo data.</sub>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/project-overview.png" width="100%" alt="Moonvers project overview with health, visitors, live preview and versions">
+  <br/><sub>Check project health, preview your site and review recent versions. Demo data.</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/database.png" width="100%" alt="Moonvers database storage and a list of available backups">
+  <br/><sub>See how much storage your database uses and which backups are available. Demo data.</sub>
+</p>
+
 ## What moonvers runs for your app
 
 - **🗄️ Database:** A managed PostgreSQL database, up to one per project, on every plan — Free included. Created when your app asks for it, connected for you.
