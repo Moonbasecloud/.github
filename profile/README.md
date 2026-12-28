@@ -2,7 +2,7 @@
   <a href="https://moonvers.com/?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/Github.png">
-      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/brand-panel.svg" width="100%" alt="moonvers.com — One command. Live in minutes.">
+      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/brand-panel.svg" width="480" alt="moonvers.com — One command. Live in minutes.">
     </picture>
   </a>
 </p>
