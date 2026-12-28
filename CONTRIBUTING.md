@@ -4,7 +4,7 @@ Thanks for your interest in moonvers.
 
 ## What is open
 
-All public repositories in this organization welcome issues, including [moonbase-skill](https://github.com/Moonbasecloud/moonbase-skill), [moonbase-examples](https://github.com/Moonbasecloud/moonbase-examples) and [moonbase-deploy-action](https://github.com/Moonbasecloud/moonbase-deploy-action). The moonvers product itself is closed source: its code is not on GitHub and we do not take outside code contributions to it.
+All public repositories in this organization welcome issues, including [moonvers-skill](https://github.com/moonvers/moonvers-skill), [moonvers-examples](https://github.com/moonvers/moonvers-examples) and [moonvers-deploy-action](https://github.com/moonvers/moonvers-deploy-action). The moonvers product itself is closed source: its code is not on GitHub and we do not take outside code contributions to it.
 
 ## Issues
 

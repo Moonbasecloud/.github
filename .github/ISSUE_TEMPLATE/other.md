@@ -7,8 +7,8 @@ assignees: []
 ---
 
 <!--
-For help with your account or a project, use the contact page: https://moonvers.com/contact (or email contact@moonbase.cloud)
-For a security issue, do not open an issue: see https://github.com/Moonbasecloud/.github/blob/main/SECURITY.md
+For help with your account or a project, use the contact page: https://moonvers.com/contact (or email admin@moonvers.com)
+For a security issue, do not open an issue: see https://github.com/moonvers/.github/blob/main/SECURITY.md
 Never paste API keys, tokens or other secrets here.
 -->
 

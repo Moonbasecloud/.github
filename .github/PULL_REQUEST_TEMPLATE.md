@@ -11,4 +11,4 @@
 - [ ] One change per pull request
 - [ ] Facts match the live product and the docs
 - [ ] No secrets, API keys or `.env` files
-- [ ] I agree to follow the [Code of Conduct](https://github.com/Moonbasecloud/.github/blob/main/CODE_OF_CONDUCT.md)
+- [ ] I agree to follow the [Code of Conduct](https://github.com/moonvers/.github/blob/main/CODE_OF_CONDUCT.md)

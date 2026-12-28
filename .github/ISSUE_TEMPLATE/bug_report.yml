@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting. For account or project help, use the [contact page](https://moonvers.com/contact) or contact@moonbase.cloud. For security issues, don't use this form: see [SECURITY.md](https://github.com/Moonbasecloud/.github/blob/main/SECURITY.md).
+        Thanks for reporting. For account or project help, use the [contact page](https://moonvers.com/contact) or admin@moonvers.com. For security issues, don't use this form: see [SECURITY.md](https://github.com/moonvers/.github/blob/main/SECURITY.md).
         Never paste API keys, tokens or other secrets here.
   - type: textarea
     id: what
