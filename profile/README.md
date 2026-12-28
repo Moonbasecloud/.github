@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://moonvers.com/?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/banner-dark.png">
-      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/banner-light.png" width="100%" alt="moonvers — Build it with AI. Run it with a sentence.">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/moonvers-dark.svg">
+      <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/moonvers-light.svg" width="100%" alt="moonvers — Build it with AI. Run it with a sentence.">
     </picture>
   </a>
 </p>
@@ -38,16 +38,6 @@ Build your app in Claude, ChatGPT or Cursor. Moonvers takes it from your first p
    Every project gets a free address. Connecting your own domain is on paid plans.
 
 New here? Start with the [getting started guide](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch) or open the ready-made version of the app above, event-rsvp ([code](https://github.com/moonvers/moonvers-examples/tree/main/event-rsvp)), from the first prompt to a follow-up change.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/dashboard.png" width="100%" alt="The moonvers dashboard: plan and storage, visitors, daily traffic, countries, sources, devices and top pages">
-  <br/><sub>Your moonvers dashboard: every app, its visitors and its storage in one place. (Demo data.)</sub>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/project-overview.png" width="100%" alt="A project overview in moonvers: health, plan, visitors, live preview, password, domain, MoonGuard, badge and versions">
-  <br/><sub>One project: health, visitors, domain, versions. (Demo data.)</sub>
-</p>
 
 ## What moonvers runs for your app
 
