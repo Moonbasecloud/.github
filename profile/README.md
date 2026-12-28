@@ -39,6 +39,11 @@ Build your app in Claude, ChatGPT or Cursor. Moonvers takes it from your first p
 
 New here? Start with the [getting started guide](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=org-readme&utm_campaign=gh-launch) or open the ready-made version of the app above, event-rsvp ([code](https://github.com/moonvers/moonvers-examples/tree/main/event-rsvp)), from the first prompt to a follow-up change.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moonvers/.github/main/profile/assets/dashboard.png" width="100%" alt="Moonvers dashboard with visitor traffic, storage usage and recent activity">
+  <br/><sub>Track traffic, storage and recent activity across your apps. Demo data.</sub>
+</p>
+
 ## What moonvers runs for your app
 
 - **🗄️ Database:** A managed PostgreSQL database, up to one per project, on every plan — Free included. Created when your app asks for it, connected for you.
