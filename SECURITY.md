@@ -37,6 +37,6 @@ Please:
 
 ## Scope
 
-In scope: the moonvers platform and all public repositories in this organization, including [moonvers-skill](https://github.com/moonvers/moonvers-skill), [moonvers-examples](https://github.com/moonvers/moonvers-examples) and [moonvers-deploy-action](https://github.com/moonvers/moonvers-deploy-action).
+In scope: the moonvers platform and all public repositories in this organization, including [moonvers-skill](https://github.com/moonvers/moonvers-skill) and [moonvers-examples](https://github.com/moonvers/moonvers-examples).
 
 Abuse on a moonvers-hosted app (phishing, malware, spam) is not a vulnerability report. Use the abuse form on [moonvers.com/security](https://moonvers.com/security) instead.

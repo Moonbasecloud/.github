@@ -65,7 +65,7 @@ New here? Start with the [getting started guide](https://moonvers.com/help/getti
 
 - **[moonvers-skill](https://github.com/moonvers/moonvers-skill)**: the moonvers Skill: teaches any AI agent to build, launch and run apps on moonvers, database included. Files for Claude, ChatGPT, Cursor, Copilot and Gemini, plus AGENTS.md for Codex and other agents. MIT licensed.
 - **[moonvers-examples](https://github.com/moonvers/moonvers-examples)**: small apps that deploy to moonvers as they are, each with a one-line prompt for your AI agent, including the event page with RSVPs from the quick start, an Express guestbook and a Next.js app, each with a managed PostgreSQL database. Use one as a template. MIT licensed.
-- **[moonvers-deploy-action](https://github.com/moonvers/moonvers-deploy-action)**: a GitHub Action that deploys your repository to moonvers on every push, with your API key kept as a repository secret. The job passes only when the deploy is live. Use `moonvers/moonvers-deploy-action@v1`. MIT licensed.
+- **Deployment from GitHub Actions** is temporarily unavailable through the public action. For a manual deployment, [connect your AI tool](https://moonvers.com/connect/).
 
 ## Connect
 
